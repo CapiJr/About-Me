@@ -142,12 +142,21 @@ body{
         text-align: center;
         font-size: 50px;
         margin-bottom: 20px;
+        @media screen and (max-width: 700px){
+            &{
+                font-size: 30px;
+            }
+        }
     }
 
     .descripcion{
         text-align: center;
         font-size: 20px;
-        
+         @media screen and (max-width:700px){
+            &{
+                font-size: 15px;
+            }
+        }
     }
 }
 
